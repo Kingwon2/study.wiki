@@ -15,6 +15,3 @@
   * 용어2-1
 * 문서 링크
 [Test] (https://github.com/Kingwon2/study)
-ㅇㄴㄹㅇㄴㄹㄴㅇㄹ
-ㅇㄴㄹㅇㄴㄹㄴㅇㄹㄴㅇ
-ㅇㄴㄹ
